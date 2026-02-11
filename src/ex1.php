@@ -21,7 +21,7 @@ $g3 = 5;
 <tr>
 <td>1</td>
 <td>John</td>
-<td><?php echo $g1; ?></td>
+<td><?php echo $g1; ?></td>`
 </tr>
 <tr>
 <td>2</td>
